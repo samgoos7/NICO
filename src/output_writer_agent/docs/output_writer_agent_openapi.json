@@ -1,0 +1,323 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Output Writer Agent API",
+    "description": "Converts family structure data into organized product catalogs with hierarchical product groups and parent SKUs. Processes family structures from the Family Structure Agent and generates Excel exports with comprehensive product metadata, SEO content, and manufacturer details.",
+    "version": "1.0.0",
+    "contact": {
+      "name": "NLOCKD Support",
+      "url": "https://nlockd.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://nlockd-production-42d651f2d89458039ab4f08b6e85f6fe.eu.langgraph.app",
+      "description": "Production server"
+    }
+  ],
+  "security": [
+    {
+      "ApiKeyAuth": []
+    }
+  ],
+  "paths": {
+    "/runs/wait": {
+      "post": {
+        "summary": "Process family structure data into organized product catalog",
+        "description": "Converts family structure data into Excel exports with product groups, parent SKUs, variants, and optional SEO content",
+        "operationId": "processOutputWriter",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OutputWriterRequest"
+              },
+              "examples": {
+                "basic_request": {
+                  "summary": "Basic family structure processing - Apple Products",
+                  "value": {
+                    "assistant_id": "output-writer-agent-id",
+                    "input": {
+                      "family_structure": [
+                        {
+                          "grandparent_family": {
+                            "id": 1000,
+                            "name": "iPhone 15"
+                          },
+                          "products": [
+                            {
+                              "main_product": {
+                                "product_name": "iPhone 15 Pro Blue Titanium 128GB",
+                                "product_description": "The iPhone 15 Pro features a titanium design with advanced camera system and powerful A17 Pro chip. Available in stunning Blue Titanium finish with 128GB storage capacity.",
+                                "product_specifications": "Storage: 128GB; Color: Blue Titanium; Display: 6.1-inch Super Retina XDR; Chip: A17 Pro; Camera: Pro camera system with 48MP Main; Battery: Up to 23 hours video playback; Weight: 187g; SKU: IP15P-BT-128",
+                                "ean": "1234567890123",
+                                "sku": "IP15P-BT-128",
+                                "price": 1199.99,
+                                "brand_name": "Apple",
+                                "images": [
+                                  "https://example.com/iphone15pro-blue-1.jpg",
+                                  "https://example.com/iphone15pro-blue-2.jpg"
+                                ],
+                                "row_id": 0,
+                                "size": "146.6 x 70.6 x 8.25 mm; 187g",
+                                "color": "Blue Titanium",
+                                "items_in_packaging": 1
+                              },
+                              "variants": [
+                                {
+                                  "product_name": "iPhone 15 Pro Natural Titanium 128GB",
+                                  "product_description": "The iPhone 15 Pro features a titanium design with advanced camera system and powerful A17 Pro chip. Available in elegant Natural Titanium finish with 128GB storage capacity.",
+                                  "product_specifications": "Storage: 128GB; Color: Natural Titanium; Display: 6.1-inch Super Retina XDR; Chip: A17 Pro; Camera: Pro camera system with 48MP Main; Battery: Up to 23 hours video playback; Weight: 187g; SKU: IP15P-NT-128",
+                                  "ean": "1234567890124",
+                                  "sku": "IP15P-NT-128",
+                                  "price": 1199.99,
+                                  "brand_name": "Apple",
+                                  "images": [
+                                    "https://example.com/iphone15pro-natural-1.jpg"
+                                  ],
+                                  "row_id": 1,
+                                  "size": "146.6 x 70.6 x 8.25 mm; 187g",
+                                  "color": "Natural Titanium",
+                                  "items_in_packaging": 1
+                                }
+                              ],
+                              "total_products": 2
+                            }
+                          ],
+                          "total_products": 2
+                        },
+                        {
+                          "grandparent_family": {
+                            "id": 1002,
+                            "name": "AirPods Pro"
+                          },
+                          "products": [
+                            {
+                              "main_product": {
+                                "product_name": "AirPods Pro 2nd Generation",
+                                "product_description": "AirPods Pro feature Active Noise Cancellation, Transparency mode, and Spatial Audio. The 2nd generation includes the H2 chip for enhanced performance and up to 6 hours of listening time.",
+                                "product_specifications": "Chip: Apple H2; Active Noise Cancellation: Yes; Transparency Mode: Yes; Spatial Audio: Yes; Battery Life: Up to 6 hours listening, up to 30 hours with case; Water Resistance: IPX4; Weight: 5.3g each; SKU: APP-2ND-GEN",
+                                "ean": "1234567890133",
+                                "sku": "APP-2ND-GEN",
+                                "price": 249.99,
+                                "brand_name": "Apple",
+                                "images": [
+                                  "https://example.com/airpods-pro-2-1.jpg"
+                                ],
+                                "row_id": 10,
+                                "size": "30.9 x 21.8 x 24.0 mm; 5.3g each",
+                                "color": "White",
+                                "items_in_packaging": 1
+                              },
+                              "variants": [],
+                              "total_products": 1
+                            }
+                          ],
+                          "total_products": 1
+                        }
+                      ],
+                      "supplier": "TechSupplier Inc"
+                    }
+                  }
+                },
+                "with_seo": {
+                  "summary": "With SEO content generation",
+                  "value": {
+                    "assistant_id": "output-writer-agent-id",
+                    "input": {
+                      "family_structure": [
+                        {
+                          "grandparent_family": {
+                            "id": 1003,
+                            "name": "Galaxy S24"
+                          },
+                          "products": [
+                            {
+                              "main_product": {
+                                "product_name": "Galaxy S24 128GB Gray",
+                                "product_description": "The Samsung Galaxy S24 features a premium design with advanced AI capabilities and pro-grade camera system. Available in sophisticated Gray finish with 128GB storage.",
+                                "product_specifications": "Storage: 128GB; Color: Marble Gray; Display: 6.2-inch Dynamic AMOLED 2X; Processor: Snapdragon 8 Gen 3; Camera: Triple camera with 50MP main; Battery: 4000mAh; Weight: 167g; SKU: GS24-GR-128",
+                                "ean": "1234567890131",
+                                "sku": "GS24-GR-128",
+                                "price": 799.99,
+                                "brand_name": "Samsung",
+                                "images": [
+                                  "https://example.com/galaxy-s24-gray-1.jpg"
+                                ],
+                                "row_id": 8,
+                                "size": "147.0 x 70.6 x 7.6 mm; 167g",
+                                "color": "Marble Gray",
+                                "items_in_packaging": 1
+                              },
+                              "variants": [],
+                              "total_products": 1
+                            }
+                          ],
+                          "total_products": 1
+                        }
+                      ],
+                      "supplier": "Global Supplier",
+                      "languages": ["NL", "ENG"]
+                    }
+                  }
+                },
+                "with_brand_catalogue": {
+                  "summary": "With brand catalogue for manufacturer details",
+                  "value": {
+                    "assistant_id": "output-writer-agent-id",
+                    "input": {
+                      "family_structure": [
+                        {
+                          "grandparent_family": {
+                            "id": 1001,
+                            "name": "MacBook Pro"
+                          },
+                          "products": [
+                            {
+                              "main_product": {
+                                "product_name": "MacBook Pro 14-inch Silver M3",
+                                "product_description": "The 14-inch MacBook Pro with M3 chip delivers exceptional performance for professionals. Features a stunning Liquid Retina XDR display and up to 22 hours of battery life.",
+                                "product_specifications": "Screen: 14.2-inch Liquid Retina XDR; Chip: Apple M3; Memory: 8GB unified memory; Storage: 512GB SSD; Color: Silver; Ports: 3x Thunderbolt 4, HDMI, SDXC, MagSafe 3; Weight: 1.55kg; SKU: MBP14-SL-M3",
+                                "ean": "1234567890128",
+                                "sku": "MBP14-SL-M3",
+                                "price": 1999.99,
+                                "brand_name": "Apple",
+                                "images": [
+                                  "https://example.com/macbook14-silver-1.jpg"
+                                ],
+                                "row_id": 5,
+                                "size": "31.26 x 22.12 x 1.55 cm; 1.55kg",
+                                "color": "Silver",
+                                "items_in_packaging": 1
+                              },
+                              "variants": [],
+                              "total_products": 1
+                            }
+                          ],
+                          "total_products": 1
+                        }
+                      ],
+                      "supplier": "Electronics Co",
+                      "brand_catalogue": [
+                        {
+                          "name": "Apple",
+                          "manufacturer_details": {
+                            "manufacturer_country": "United States",
+                            "manufacturer_city": "Cupertino",
+                            "manufacturer_name": "Apple Inc."
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Processing completed successfully or with error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OutputWriterResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "ApiKeyAuth": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-api-key",
+        "description": "API key for authentication"
+      }
+    },
+    "schemas": {
+      "OutputWriterRequest": {
+        "type": "object",
+        "required": ["assistant_id", "input"],
+        "properties": {
+          "assistant_id": {
+            "type": "string",
+            "description": "Assistant ID for the output writer agent"
+          },
+          "input": {
+            "$ref": "#/components/schemas/OutputWriterInput"
+          }
+        }
+      },
+      "OutputWriterInput": {
+        "type": "object",
+        "required": ["family_structure", "supplier"],
+        "properties": {
+          "family_structure": {
+            "type": "array",
+            "description": "Array of family objects from Family Structure Agent",
+            "items": {
+              "type": "object"
+            }
+          },
+          "supplier": {
+            "type": "string",
+            "description": "Supplier name for the products"
+          },
+          "brand_catalogue": {
+            "type": "array",
+            "description": "Optional brand catalogue with manufacturer details",
+            "items": {
+              "type": "object"
+            }
+          },
+          "languages": {
+            "type": "array",
+            "description": "Language codes for SEO content generation",
+            "items": {
+              "type": "string",
+              "enum": ["NL", "ENG", "FR", "GER", "ESP", "ITA", "POL", "SWE", "IRE"]
+            }
+          }
+        }
+      },
+      "OutputWriterResponse": {
+        "type": "object",
+        "required": ["status", "message", "file_dict"],
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": ["complete", "error"],
+            "description": "Processing status"
+          },
+          "message": {
+            "type": "string",
+            "description": "Human-readable status message"
+          },
+          "file_dict": {
+            "type": "object",
+            "properties": {
+              "file_name": {
+                "type": "string",
+                "description": "Generated file name"
+              },
+              "file_type": {
+                "type": "string",
+                "description": "File type"
+              },
+              "content_base64": {
+                "type": "string",
+                "description": "Base64 encoded file content"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

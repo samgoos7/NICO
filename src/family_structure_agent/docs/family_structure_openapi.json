@@ -1,0 +1,252 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Family Structure Agent",
+    "version": "0.1.0",
+    "description": "API for the Family Structure Agent — accepts an analyzed CSV dataset and organizes products into hierarchical families. Pipeline: Input Validation → Structure Generation (LLM/tooling) → Postprocess → Finish. Outputs a normalized list of families.",
+    "contact": {
+      "name": "Flowmatic Support",
+      "email": "support@flowmatic.ai"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://nlockd-production-42d651f2d89458039ab4f08b6e85f6fe.eu.langgraph.app",
+      "description": "Production server"
+    }
+  ],
+  "paths": {
+    "/runs/wait": {
+      "post": {
+        "summary": "Execute Family Structure Agent",
+        "description": "Processes analyzed product rows and groups them into hierarchical families. Steps: Input Validation → Structure Generation → Postprocess → Finish.",
+        "operationId": "executeFamilyStructure",
+        "tags": ["Family Structure Workflow"],
+        "security": [
+          {"ApiKeyAuth": []}
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/WorkflowRequest"},
+              "examples": {
+                "minimal": {
+                  "summary": "Minimal request",
+                  "value": {
+                    "assistant_id": "87bb6fdd-b187-513d-8901-b89c5ee0919f",
+                    "input": {
+                      "analyzed_csv": [
+                        {
+                          "row_id": 0,
+                          "product_name": "Phone X Pro Blue",
+                          "brand_name": "BrandX",
+                          "sku": "X-PRO-BLU",
+                          "images": []
+                        },
+                        {
+                          "row_id": 1,
+                          "product_name": "Phone X Pro Black",
+                          "brand_name": "BrandX",
+                          "sku": "X-PRO-BLK",
+                          "images": []
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Workflow executed successfully",
+            "content": {
+              "application/json": {
+                "schema": {"$ref": "#/components/schemas/WorkflowResponse"},
+                "examples": {
+                  "complete_success": {
+                    "summary": "Complete - Families built",
+                    "description": "Successful processing produced families",
+                    "value": {
+                      "status": "complete",
+                      "message": "Built 1 families.",
+                      "family_structure": [
+                        {
+                          "grandparent_family": {"id": 1000, "name": "BrandX"},
+                          "products": [
+                            {
+                              "main_product": {"row_id": 0, "product_name": "Phone X Pro Blue", "brand_name": "BrandX", "sku": "X-PRO-BLU", "images": []},
+                              "variants": [
+                                {"row_id": 1, "product_name": "Phone X Pro Black", "brand_name": "BrandX", "sku": "X-PRO-BLK", "images": []}
+                              ],
+                              "total_products": 2
+                            }
+                          ],
+                          "total_products": 2
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request - Invalid input parameters",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {"type": "string", "example": "error"},
+                    "message": {"type": "string", "example": "Invalid request payload"}
+                  }
+                },
+                "example": {
+                  "status": "error",
+                  "message": "Invalid input: expected analyzed_csv with proper row schema"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized - Invalid API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {"type": "string", "example": "error"},
+                    "message": {"type": "string", "example": "Unauthorized"}
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error - Workflow execution failed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {"type": "string", "example": "error"},
+                    "message": {"type": "string", "example": "Internal server error"}
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "ApiKeyAuth": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-api-key",
+        "description": "API key for authentication",
+        "x-displayName": "API Key",
+        "x-example": "your-secret-api-key-here"
+      }
+    },
+    "schemas": {
+      "WorkflowRequest": {
+        "type": "object",
+        "required": ["assistant_id", "input"],
+        "properties": {
+          "assistant_id": {
+            "type": "string",
+            "description": "Assistant identifier for the Family Structure Agent",
+            "default": "87bb6fdd-b187-513d-8901-b89c5ee0919f",
+            "example": "87bb6fdd-b187-513d-8901-b89c5ee0919f"
+          },
+          "input": {"$ref": "#/components/schemas/InputState"}
+        },
+        "description": "Request payload for workflow execution"
+      },
+      "InputState": {
+        "type": "object",
+        "required": ["analyzed_csv"],
+        "properties": {
+          "analyzed_csv": {
+            "type": "array",
+            "items": {"$ref": "#/components/schemas/AnalyzedRow"},
+            "description": "Structured product rows produced by the analyze-input agent"
+          }
+        },
+        "description": "Input parameters for the family structure workflow"
+      },
+      "AnalyzedRow": {
+        "type": "object",
+        "required": ["row_id"],
+        "properties": {
+          "product_name": {"type": "string", "nullable": true},
+          "product_description": {"type": "string", "nullable": true},
+          "product_specifications": {"type": "string", "nullable": true},
+          "ean": {"type": "string", "nullable": true},
+          "sku": {"type": "string", "nullable": true},
+          "price": {"type": "number", "format": "float", "nullable": true},
+          "brand_name": {"type": "string", "nullable": true},
+          "images": {"type": "array", "items": {"type": "string"}},
+          "row_id": {"type": "integer"}
+        },
+        "description": "Single analyzed product row"
+      },
+      "Family": {
+        "type": "object",
+        "properties": {
+          "grandparent_family": {
+            "type": "object",
+            "nullable": true,
+            "properties": {
+              "id": {"type": "integer", "nullable": true},
+              "name": {"type": "string", "nullable": true}
+            }
+          },
+          "products": {
+            "type": "array",
+            "items": {"$ref": "#/components/schemas/FamilyProductEntry"}
+          },
+          "total_products": {"type": "integer", "nullable": true}
+        },
+        "description": "A single family grouping with grandparent and product entries"
+      },
+      "FamilyProductEntry": {
+        "type": "object",
+        "properties": {
+          "main_product": {"$ref": "#/components/schemas/AnalyzedRow"},
+          "variants": {"type": "array", "items": {"$ref": "#/components/schemas/AnalyzedRow"}},
+          "total_products": {"type": "integer"}
+        },
+        "description": "Main product with its variant products"
+      },
+      "WorkflowResponse": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": ["complete", "error"],
+            "description": "Processing status"
+          },
+          "message": {
+            "type": "string",
+            "description": "Descriptive status message explaining the result"
+          },
+          "family_structure": {
+            "type": "array",
+            "items": {"$ref": "#/components/schemas/Family"},
+            "description": "Normalized family list"
+          }
+        },
+        "description": "Workflow execution result for family structure"
+      }
+    }
+  }
+}
+
+

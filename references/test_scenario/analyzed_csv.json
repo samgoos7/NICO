@@ -1,0 +1,200 @@
+[
+  {
+    "product_name": "iPhone 15 Pro Blue Titanium 128GB",
+    "product_description": "The iPhone 15 Pro features a titanium design with advanced camera system and powerful A17 Pro chip. Available in stunning Blue Titanium finish with 128GB storage capacity.",
+    "product_specifications": "Storage: 128GB; Color: Blue Titanium; Display: 6.1-inch Super Retina XDR; Chip: A17 Pro; Camera: Pro camera system with 48MP Main; Battery: Up to 23 hours video playback; Weight: 187g; SKU: IP15P-BT-128",
+    "ean": "1234567890123",
+    "sku": "IP15P-BT-128",
+    "price": 1199.99,
+    "brand_name": "Apple",
+    "images": [
+      "https://example.com/iphone15pro-blue-1.jpg",
+      "https://example.com/iphone15pro-blue-2.jpg",
+      "https://example.com/iphone15pro-blue-3.jpg"
+    ],
+    "row_id": 0,
+    "items_in_packaging": 1,
+    "color": "Blue Titanium",
+    "size": "146.6 x 70.6 x 8.25 mm; 187g"
+  },
+  {
+    "product_name": "iPhone 15 Pro Natural Titanium 128GB",
+    "product_description": "The iPhone 15 Pro features a titanium design with advanced camera system and powerful A17 Pro chip. Available in elegant Natural Titanium finish with 128GB storage capacity.",
+    "product_specifications": "Storage: 128GB; Color: Natural Titanium; Display: 6.1-inch Super Retina XDR; Chip: A17 Pro; Camera: Pro camera system with 48MP Main; Battery: Up to 23 hours video playback; Weight: 187g; SKU: IP15P-NT-128",
+    "ean": "1234567890124",
+    "sku": "IP15P-NT-128",
+    "price": 1199.99,
+    "brand_name": "Apple",
+    "images": [
+      "https://example.com/iphone15pro-natural-1.jpg",
+      "https://example.com/iphone15pro-natural-2.jpg",
+      "https://example.com/iphone15pro-natural-3.jpg"
+    ],
+    "row_id": 1,
+    "items_in_packaging": 1,
+    "color": "Natural Titanium",
+    "size": "146.6 x 70.6 x 8.25 mm; 187g"
+  },
+  {
+    "product_name": "iPhone 15 Pro Blue Titanium 256GB",
+    "product_description": "The iPhone 15 Pro features a titanium design with advanced camera system and powerful A17 Pro chip. Available in stunning Blue Titanium finish with 256GB storage capacity.",
+    "product_specifications": "Storage: 256GB; Color: Blue Titanium; Display: 6.1-inch Super Retina XDR; Chip: A17 Pro; Camera: Pro camera system with 48MP Main; Battery: Up to 23 hours video playback; Weight: 187g; SKU: IP15P-BT-256",
+    "ean": "1234567890125",
+    "sku": "IP15P-BT-256",
+    "price": 1399.99,
+    "brand_name": "Apple",
+    "images": [
+      "https://example.com/iphone15pro-blue-256-1.jpg",
+      "https://example.com/iphone15pro-blue-256-2.jpg",
+      "https://example.com/iphone15pro-blue-256-3.jpg"
+    ],
+    "row_id": 2,
+    "items_in_packaging": 1,
+    "color": "Blue Titanium",
+    "size": "146.6 x 70.6 x 8.25 mm; 187g"
+  },
+  {
+    "product_name": "iPhone 15 Pink 128GB",
+    "product_description": "The iPhone 15 features an elegant design with advanced camera system and powerful A16 Bionic chip. Available in beautiful Pink finish with 128GB storage capacity.",
+    "product_specifications": "Storage: 128GB; Color: Pink; Display: 6.1-inch Super Retina XDR; Chip: A16 Bionic; Camera: Advanced dual-camera system with 48MP Main; Battery: Up to 20 hours video playback; Weight: 171g; SKU: IP15-PK-128",
+    "ean": "1234567890126",
+    "sku": "IP15-PK-128",
+    "price": 899.99,
+    "brand_name": "Apple",
+    "images": [
+      "https://example.com/iphone15-pink-1.jpg",
+      "https://example.com/iphone15-pink-2.jpg",
+      "https://example.com/iphone15-pink-3.jpg"
+    ],
+    "row_id": 3,
+    "items_in_packaging": 1,
+    "color": "Pink",
+    "size": "147.6 x 71.6 x 7.80 mm; 171g"
+  },
+  {
+    "product_name": "iPhone 15 Blue 128GB",
+    "product_description": "The iPhone 15 features an elegant design with advanced camera system and powerful A16 Bionic chip. Available in vibrant Blue finish with 128GB storage capacity.",
+    "product_specifications": "Storage: 128GB; Color: Blue; Display: 6.1-inch Super Retina XDR; Chip: A16 Bionic; Camera: Advanced dual-camera system with 48MP Main; Battery: Up to 20 hours video playback; Weight: 171g; SKU: IP15-BL-128",
+    "ean": "1234567890127",
+    "sku": "IP15-BL-128",
+    "price": 899.99,
+    "brand_name": "Apple",
+    "images": [
+      "https://example.com/iphone15-blue-1.jpg",
+      "https://example.com/iphone15-blue-2.jpg",
+      "https://example.com/iphone15-blue-3.jpg"
+    ],
+    "row_id": 4,
+    "items_in_packaging": 1,
+    "color": "Blue",
+    "size": "147.6 x 71.6 x 7.80 mm; 171g"
+  },
+  {
+    "product_name": "MacBook Pro 14-inch Silver M3",
+    "product_description": "The 14-inch MacBook Pro with M3 chip delivers exceptional performance for professionals. Features a stunning Liquid Retina XDR display and up to 22 hours of battery life.",
+    "product_specifications": "Screen: 14.2-inch Liquid Retina XDR; Chip: Apple M3; Memory: 8GB unified memory; Storage: 512GB SSD; Color: Silver; Ports: 3x Thunderbolt 4, HDMI, SDXC, MagSafe 3; Weight: 1.55kg; SKU: MBP14-SL-M3",
+    "ean": "1234567890128",
+    "sku": "MBP14-SL-M3",
+    "price": 1999.99,
+    "brand_name": "Apple",
+    "images": [
+      "https://example.com/macbook14-silver-1.jpg",
+      "https://example.com/macbook14-silver-2.jpg",
+      "https://example.com/macbook14-silver-3.jpg"
+    ],
+    "row_id": 5,
+    "items_in_packaging": 1,
+    "color": "Silver",
+    "size": "31.26 x 22.12 x 1.55 cm; 1.55kg"
+  },
+  {
+    "product_name": "MacBook Pro 14-inch Space Gray M3",
+    "product_description": "The 14-inch MacBook Pro with M3 chip delivers exceptional performance for professionals. Features a stunning Liquid Retina XDR display and up to 22 hours of battery life.",
+    "product_specifications": "Screen: 14.2-inch Liquid Retina XDR; Chip: Apple M3; Memory: 8GB unified memory; Storage: 512GB SSD; Color: Space Gray; Ports: 3x Thunderbolt 4, HDMI, SDXC, MagSafe 3; Weight: 1.55kg; SKU: MBP14-SG-M3",
+    "ean": "1234567890129",
+    "sku": "MBP14-SG-M3",
+    "price": 1999.99,
+    "brand_name": "Apple",
+    "images": [
+      "https://example.com/macbook14-spacegray-1.jpg",
+      "https://example.com/macbook14-spacegray-2.jpg",
+      "https://example.com/macbook14-spacegray-3.jpg"
+    ],
+    "row_id": 6,
+    "items_in_packaging": 1,
+    "color": "Space Gray",
+    "size": "31.26 x 22.12 x 1.55 cm; 1.55kg"
+  },
+  {
+    "product_name": "MacBook Pro 16-inch Silver M3 Pro",
+    "product_description": "The 16-inch MacBook Pro with M3 Pro chip offers incredible performance for demanding workflows. Features a large Liquid Retina XDR display and advanced thermal design.",
+    "product_specifications": "Screen: 16.2-inch Liquid Retina XDR; Chip: Apple M3 Pro; Memory: 18GB unified memory; Storage: 512GB SSD; Color: Silver; Ports: 3x Thunderbolt 4, HDMI, SDXC, MagSafe 3; Weight: 2.14kg; SKU: MBP16-SL-M3P",
+    "ean": "1234567890130",
+    "sku": "MBP16-SL-M3P",
+    "price": 2499.99,
+    "brand_name": "Apple",
+    "images": [
+      "https://example.com/macbook16-silver-1.jpg",
+      "https://example.com/macbook16-silver-2.jpg",
+      "https://example.com/macbook16-silver-3.jpg"
+    ],
+    "row_id": 7,
+    "items_in_packaging": 1,
+    "color": "Silver",
+    "size": "35.57 x 24.81 x 1.68 cm; 2.14kg"
+  },
+  {
+    "product_name": "Galaxy S24 128GB Gray",
+    "product_description": "The Samsung Galaxy S24 features a premium design with advanced AI capabilities and pro-grade camera system. Available in sophisticated Gray finish with 128GB storage.",
+    "product_specifications": "Storage: 128GB; Color: Marble Gray; Display: 6.2-inch Dynamic AMOLED 2X; Processor: Snapdragon 8 Gen 3; Camera: Triple camera with 50MP main; Battery: 4000mAh; Weight: 167g; SKU: GS24-GR-128",
+    "ean": "1234567890131",
+    "sku": "GS24-GR-128",
+    "price": 799.99,
+    "brand_name": "Samsung",
+    "images": [
+      "https://example.com/galaxy-s24-gray-1.jpg",
+      "https://example.com/galaxy-s24-gray-2.jpg",
+      "https://example.com/galaxy-s24-gray-3.jpg"
+    ],
+    "row_id": 8,
+    "items_in_packaging": 1,
+    "color": "Marble Gray",
+    "size": "147.0 x 70.6 x 7.6 mm; 167g"
+  },
+  {
+    "product_name": "Galaxy S24 256GB Violet",
+    "product_description": "The Samsung Galaxy S24 features a premium design with advanced AI capabilities and pro-grade camera system. Available in stunning Cobalt Violet finish with 256GB storage.",
+    "product_specifications": "Storage: 256GB; Color: Cobalt Violet; Display: 6.2-inch Dynamic AMOLED 2X; Processor: Snapdragon 8 Gen 3; Camera: Triple camera with 50MP main; Battery: 4000mAh; Weight: 167g; SKU: GS24-VI-256",
+    "ean": "1234567890132",
+    "sku": "GS24-VI-256",
+    "price": 899.99,
+    "brand_name": "Samsung",
+    "images": [
+      "https://example.com/galaxy-s24-violet-1.jpg",
+      "https://example.com/galaxy-s24-violet-2.jpg",
+      "https://example.com/galaxy-s24-violet-3.jpg"
+    ],
+    "row_id": 9,
+    "items_in_packaging": 1,
+    "color": "Cobalt Violet",
+    "size": "147.0 x 70.6 x 7.6 mm; 167g"
+  },
+  {
+    "product_name": "AirPods Pro 2nd Generation",
+    "product_description": "AirPods Pro feature Active Noise Cancellation, Transparency mode, and Spatial Audio. The 2nd generation includes the H2 chip for enhanced performance and up to 6 hours of listening time.",
+    "product_specifications": "Chip: Apple H2; Active Noise Cancellation: Yes; Transparency Mode: Yes; Spatial Audio: Yes; Battery Life: Up to 6 hours listening, up to 30 hours with case; Water Resistance: IPX4; Weight: 5.3g each; SKU: APP-2ND-GEN",
+    "ean": "1234567890133",
+    "sku": "APP-2ND-GEN",
+    "price": 249.99,
+    "brand_name": "Apple",
+    "images": [
+      "https://example.com/airpods-pro-2-1.jpg",
+      "https://example.com/airpods-pro-2-2.jpg",
+      "https://example.com/airpods-pro-2-3.jpg"
+    ],
+    "row_id": 10,
+    "items_in_packaging": 1,
+    "color": "White",
+    "size": "30.9 x 21.8 x 24.0 mm; 5.3g each"
+  }
+]

@@ -1,0 +1,67 @@
+Metadata-Version: 2.4
+Name: nlockd-agent-project
+Version: 0.1.0
+Summary: NLOCKD Agent ecosystem for product data processing with LangGraph
+Author-email: NLOCKD <support@nlockd.com>
+License: MIT
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: langgraph>=0.2.0
+Requires-Dist: langchain>=0.3.0
+Requires-Dist: langchain-openai>=0.2.0
+Requires-Dist: pydantic>=2.0.0
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: openpyxl>=3.1.0
+Requires-Dist: python-multipart>=0.0.6
+Requires-Dist: fastapi>=0.100.0
+Requires-Dist: uvicorn>=0.23.0
+Requires-Dist: firebase-admin>=6.0.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.21.0; extra == "dev"
+Requires-Dist: black>=23.0.0; extra == "dev"
+Requires-Dist: isort>=5.12.0; extra == "dev"
+Requires-Dist: flake8>=6.0.0; extra == "dev"
+Dynamic: license-file
+
+# NLOCKD Agents
+
+Minimal overview of the agents available in `src/` and where to find their docs.
+
+## Projects in `src/`
+
+- `src/analyze_input_agent/`
+  - Purpose: Validate, analyze, and normalize supplier CSV/XLSX into structured rows with unified brands and completeness status.
+  - Docs: `src/analyze_input_agent/docs/`
+    - `analyze_input_openapi.json`
+    - `swagger-ui.html`
+    - `serve.py` (start a local docs server)
+
+- `src/family_structure_agent/`
+  - Purpose: Build hierarchical product families from `analyzed_csv` rows.
+  - Docs: `src/family_structure_agent/docs/`
+    - `family_structure_openapi.json`
+    - `swagger-ui.html`
+    - `serve.py` (start a local docs server)
+
+- `src/output_writer_agent/`
+  - Purpose: Convert family structure data into organized product catalogs with hierarchical product groups and parent SKUs, generating Excel exports with comprehensive product metadata, SEO content, and manufacturer details.
+  - Docs: `src/output_writer_agent/docs/`
+    - `output_writer_agent_openapi.json`
+    - `swagger-ui.html`
+    - `serve.py` (start a local docs server)
+
+## Open Swagger locally
+
+- Analyze Input Agent
+  - `cd src/analyze_input_agent/docs && python serve.py`
+  - Open `http://localhost:8080/swagger-ui.html`
+
+- Family Structure Agent
+  - `cd src/family_structure_agent/docs && python serve.py`
+  - Open `http://localhost:8080/swagger-ui.html`
+
+- Output Writer Agent
+  - `cd src/output_writer_agent/docs && python serve.py`
+  - Open `http://localhost:8080/swagger-ui.html`

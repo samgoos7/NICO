@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Apple",
+    "manufacturer_details": {
+      "manufacturer_name": "Apple Inc.",
+      "manufacturer_address": "One Apple Park Way",
+      "manufacturer_city": "Cupertino",
+      "manufacturer_state_region_or_province": "California",
+      "manufacturer_postal_code": "95014",
+      "manufacturer_country": "United States",
+      "country_of_origin": "United States",
+      "url_of_brand": "https://www.apple.com"
+    }
+  },
+  {
+    "name": "Samsung",
+    "manufacturer_details": {
+      "manufacturer_name": "Samsung Electronics Co., Ltd.",
+      "manufacturer_address": "129 Samsung-ro, Yeongtong-gu",
+      "manufacturer_city": "Suwon-si",
+      "manufacturer_state_region_or_province": "Gyeonggi-do",
+      "manufacturer_postal_code": "16677",
+      "manufacturer_country": "South Korea",
+      "country_of_origin": "South Korea",
+      "url_of_brand": "https://www.samsung.com"
+    }
+  }
+]

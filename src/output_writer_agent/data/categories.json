@@ -1,0 +1,1353 @@
+{
+  "categories": [
+    {
+      "name": "Muziek, Film & Gaming",
+      "subcategories": [
+        {
+          "name": "Films & Series",
+          "labels": [
+            "Alles in Films & Series",
+            "DVD's",
+            "Blu-ray's",
+            "4K Blu-ray's",
+            "Films",
+            "Series",
+            "Te reserveren films & series",
+            "Aanbiedingen",
+            "Outlet"
+          ]
+        },
+        {
+          "name": "Muziek",
+          "labels": [
+            "Alles in Muziek",
+            "Cd's",
+            "Lp's",
+            "Muziek Dvd & Blu-ray",
+            "Te reserveren",
+            "Aanbiedingen",
+            "Platenspelers",
+            "Muziekinstrumenten, DJ & Studio",
+            "Bladmuziek"
+          ]
+        },
+        {
+          "name": "Videogames",
+          "labels": [
+            "Alles in Videogames",
+            "Pre-orders",
+            "PlayStation 5",
+            "Xbox Series X",
+            "Nintendo Switch",
+            "PlayStation 4",
+            "Xbox One",
+            "Game uitbreidingen",
+            "Games voor retroconsoles",
+            "Gamingdeals"
+          ]
+        },
+        {
+          "name": "Gameconsoles & -accessoires",
+          "labels": [
+            "Alles in Gaming",
+            "Consoles",
+            "Controllers",
+            "Gaming headsets",
+            "Racing hardware",
+            "Gaming toetsenborden",
+            "Gaming muizen",
+            "Gaming muismatten",
+            "Gaming bureaus",
+            "Opladen",
+            "VR-brillen",
+            "Opbergen & beschermen"
+          ]
+        },
+        {
+          "name": "Digitale games & Gaming tegoeden",
+          "labels": [
+            "Alles in Digitale games & tegoeden",
+            "PlayStation Network",
+            "Nintendo eShop",
+            "Xbox Live",
+            "Downloadbare videogames",
+            "Downloadbare speeltijd & tegoed",
+            "Informatie over downloadbare games"
+          ]
+        },
+        {
+          "name": "PC Gaming",
+          "labels": [
+            "Gaming laptops",
+            "Gaming desktops",
+            "Gaming muizen",
+            "Gaming toetsenborden",
+            "PC Games",
+            "Gaming headsets",
+            "Game- & Racestoelen",
+            "Gaming controllers",
+            "Racesturen",
+            "Gaming monitoren"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Computer & Elektronica",
+      "subcategories": [
+        {
+          "name": "Computers & Accessoires",
+          "labels": [
+            "Alles in Computer",
+            "Laptops",
+            "Monitoren",
+            "PC-Accessoires",
+            "Desktops",
+            "Printers & Supplies",
+            "Netwerk & Internet",
+            "Tassen en Hoezen",
+            "Dataopslag",
+            "Beamers",
+            "Software",
+            "PC-Gaming",
+            "Componenten & Onderdelen"
+          ]
+        },
+        {
+          "name": "Beeld & Geluid",
+          "labels": [
+            "Kinderelektronica",
+            "Televisies",
+            "Hulp bij aankoop van je televisie",
+            "Televisie accessoires",
+            "Beamers",
+            "Alles in Audio & Hifi",
+            "Ontdek de nieuwe AirPods",
+            "Oordopjes",
+            "Koptelefoons",
+            "Draadloze Speakers",
+            "Soundbars",
+            "Platenspelers",
+            "Radio's"
+          ]
+        },
+        {
+          "name": "Camera's & Accessoires",
+          "labels": [
+            "Alles in Camera’s",
+            "Fotocamera’s",
+            "Videocamera’s",
+            "Instant camera’s",
+            "Vlog camera’s",
+            "Action cams",
+            "Drones",
+            "Camera lenzen",
+            "Gimbals",
+            "Digitale fotolijsten",
+            "Batterijen & opladers",
+            "Geheugenkaarten",
+            "Camera accessoires"
+          ]
+        },
+        {
+          "name": "Telefonie, Tablets & Accessoires",
+          "labels": [
+            "Hulp bij aankoop van je smartphone",
+            "Smartphones",
+            "Refurbished smartphones",
+            "Apple iPhones",
+            "Samsung Galaxy smartphones",
+            "Telefoon accessoires",
+            "Telefoonhoesjes",
+            "Apple iPhone accessoires",
+            "Hulp bij aankoop van je tablet",
+            "Tablets",
+            "Refurbished tablets",
+            "Tabletaccessoires",
+            "E-readers & Accessoires"
+          ]
+        },
+        {
+          "name": "Smartwatches & Accessoires",
+          "labels": [
+            "Smartwatches",
+            "Refurbished smartwatches",
+            "Smartwatches met Bluetooth",
+            "Smartwatches met 4G/Bluetooth",
+            "Sporthorloges",
+            "Activitytrackers",
+            "Apple Watches",
+            "Samsung Watches",
+            "Garmin smartwatches",
+            "Fitbit smartwatches",
+            "Smartwatchbandjes",
+            "Smartwatchscreenprotectors",
+            "Smartwatchopladers"
+          ]
+        },
+        {
+          "name": "Huishoudelijke apparaten",
+          "labels": [
+            "Alles in Huishoudelijke apparaten",
+            "Stofzuigers",
+            "Wasmachines",
+            "Wasdrogers",
+            "Was-droogcombinaties",
+            "Strijkijzers & Kledingstomers",
+            "Water- en stoomreinigers",
+            "Naaimachines",
+            "Koelkasten & Vriezers",
+            "Vaatwassers"
+          ]
+        },
+        {
+          "name": "Keukenapparaten",
+          "labels": [
+            "Alles in Keukenapparaten",
+            "Koffiemachines",
+            "Waterkokers",
+            "Keukenmachines & Mixers",
+            "Airfryers, Friteuses & Elektrische kokers",
+            "Koelkasten & Vriezers",
+            "Magnetrons & Ovens",
+            "Funcooking",
+            "Vaatwassers",
+            "Broodbereiding & Grills",
+            "Kookplaten",
+            "Afzuigkappen",
+            "Fornuizen"
+          ]
+        },
+        {
+          "name": "Klimaat & Wonen",
+          "labels": [
+            "Kachels",
+            "Sfeerhaarden",
+            "Ventilatoren",
+            "Airco's",
+            "Luchtreinigers",
+            "Luchtbevochtigers",
+            "Luchtontvochtigers",
+            "Slimme verlichting",
+            "Slimme thermostaten",
+            "Slimme stekkers",
+            "Slimme deurbellen",
+            "Slimme speakers",
+            "Alles in Smart Home"
+          ]
+        },
+        {
+          "name": "Persoonlijke verzorgingsapparaten",
+          "labels": [
+            "Alles in Persoonlijke verzorgingsapparaten",
+            "Tand- & Mondverzorging",
+            "Scheren & Trimmen",
+            "Ontharen",
+            "Haarstylingtools",
+            "Weegschalen",
+            "Gezondheidsapparatuur",
+            "Massage & Ontspanning",
+            "Huidverzorging",
+            "Hand- & Voetverzorging",
+            "Pijnverlichting",
+            "Slapen & Ontwaken",
+            "Navullingen"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Speelgoed, Hobby & Feest",
+      "subcategories": [
+        {
+          "name": "Speelgoed",
+          "labels": [
+            "Alles in Speelgoed",
+            "Bouwen & Constructie",
+            "Spellen",
+            "Speelfiguren & Sets",
+            "Poppen",
+            "Voertuigen",
+            "Baby & Peuter",
+            "Knuffels & Knuffeldoekjes",
+            "Puzzels",
+            "Educatief speelgoed",
+            "Trading Cards",
+            "Rollenspel",
+            "Kidult: volwassenen speelgoed"
+          ]
+        },
+        {
+          "name": "Buitenspeelgoed",
+          "labels": [
+            "Alles in Buitenspeelgoed",
+            "Fietsen & Rijden",
+            "Sport & Spel",
+            "Skaten & Boarden",
+            "Speeltenten & -tunnels",
+            "Winterspeelgoed",
+            "Zwembaden & Hottubs",
+            "Trampolines",
+            "Speeltoestellen",
+            "Springkussen & Ballenbakken",
+            "Zandbakken",
+            "Tunierspeelgoed",
+            "Waterspeelgoed"
+          ]
+        },
+        {
+          "name": "Hobby & Creatief",
+          "labels": [
+            "Alles in Hobby & Creatief",
+            "Knutselen voor kinderen",
+            "Tekenen & Kleuren",
+            "Schilderen",
+            "Textiel & Handwerken",
+            "Diamond Painting",
+            "Embossing & Plotten",
+            "Model- & Miniatuurbouw",
+            "Sieraden maken",
+            "Home deco",
+            "Stickers & Tapes",
+            "Schrijven & Handlettering",
+            "Papier & Karton"
+          ]
+        },
+        {
+          "name": "Feest & Verkleden",
+          "labels": [
+            "Alles in verkleedkleding",
+            "Alles in feestartikelen",
+            "Kersttruien, kerstmanpakken & accessoires",
+            "Kerst feestartikelen",
+            "Carnavalskleding",
+            "Onesies",
+            "Ballonnen",
+            "Vlaggen & Slingers",
+            "Schmink",
+            "Maskers",
+            "Feestpakketten",
+            "Hoeden & Pruiken",
+            "Uitdeelcadeaus"
+          ]
+        },
+        {
+          "name": "Zoek op leeftijd",
+          "labels": [
+            "0 tot 1 jaar",
+            "1 t/m 2 jaar",
+            "3 t/m 4 jaar",
+            "5 t/m 6 jaar",
+            "7 t/m 8 jaar",
+            "9 t/m 12 jaar",
+            "13 jaar en ouder"
+          ]
+        },
+        {
+          "name": "Personages",
+          "labels": [
+            "Stitch",
+            "Bluey",
+            "Harry Potter",
+            "PAW Patrol",
+            "Pokémon",
+            "Gabby's Poppenhuis",
+            "Star Wars",
+            "Roblox",
+            "Spider-Man",
+            "Minecraft",
+            "Super Mario"
+          ]
+        },
+        {
+          "name": "Cadeautips & Deals",
+          "labels": [
+            "Populair speelgoed",
+            "Nieuwste speelgoed",
+            "Pre-orders",
+            "Kindercadeaus",
+            "Speelgoed deals",
+            "Adventskalenders",
+            "Speelgoed van het jaar",
+            "Het Grote Speelgoedboek",
+            "Kidult: volwassenen speelgoed"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zwanger, Baby & Peuter",
+      "subcategories": [
+        {
+          "name": "Zwanger & Baby",
+          "labels": [
+            "Alle babyartikelen",
+            "Zwangerschap",
+            "Babyuitzetlijst",
+            "Kraamcadeaus",
+            "Babykamer inspiratie",
+            "Baby lifestyle"
+          ]
+        },
+        {
+          "name": "Baby Lifestyle & -Mode",
+          "labels": [
+            "Alles in Baby Lifestyle",
+            "Babykleding",
+            "Meisjes",
+            "Jongens",
+            "Outlet"
+          ]
+        },
+        {
+          "name": "Babykamer & Slapen",
+          "labels": [
+            "Alles in Babykamer & Slapen",
+            "Babykamer inspiratie",
+            "Babykamermeubels",
+            "Babyslaapzakken",
+            "Zomerslaapzakken",
+            "Babykameraankleding",
+            "Slaaptrainers",
+            "Beddengoed",
+            "Babynestjes"
+          ]
+        },
+        {
+          "name": "Onderweg & Reizen",
+          "labels": [
+            "Alles in Onderweg & Reizen",
+            "i-Size autostoelen",
+            "Buggy's",
+            "Autostoeltjes",
+            "Regenhoezen voor Kinderwagens",
+            "Kinderwagens",
+            "Draagzakken & -doeken",
+            "Voetenzakken",
+            "Campingbedjes",
+            "Luiertassen & -etuis"
+          ]
+        },
+        {
+          "name": "Thuis & Veiligheid",
+          "labels": [
+            "Alles in Veiligheid",
+            "Alles in Stoeltjes",
+            "Babyboxen & Accessoires",
+            "Babyfoons",
+            "Traphekjes",
+            "Veiligheid in huis",
+            "Kinderstoelen",
+            "Kinderstoelaccessoires",
+            "Wipstoeltjes",
+            "Loopstoeltjes"
+          ]
+        },
+        {
+          "name": "Luiers & Verschonen",
+          "labels": [
+            "Alles in Luiers & Verschonen",
+            "Luiers",
+            "Zwemluiers",
+            "Billendoekjes",
+            "Luieremmers",
+            "Luieremmernavullingen",
+            "Plaspotjes",
+            "Toiletverkleiners",
+            "Zindelijkheidstraining",
+            "Snoetenpoetsers"
+          ]
+        },
+        {
+          "name": "Bad & Verzorging",
+          "labels": [
+            "Alles in Bad & Verzorging",
+            "Hydrofiele doeken",
+            "Babyhuidverzorging",
+            "Baby Zonnebrand",
+            "Snoetenpoetsers",
+            "Baby Bad- en Doucheverzorging",
+            "Babyhaarverzorging",
+            "Babybadartikelen",
+            "Elektrische neusreinigers",
+            "Neuspompjes"
+          ]
+        },
+        {
+          "name": "Eten & Drinken",
+          "labels": [
+            "Babyvoeding & benodigdheden",
+            "Borstkolven & Borstvoedingsaccessoires",
+            "Kinderservies & Drinkbekers",
+            "Voedingskussens & -hoezen",
+            "Flesvoeding",
+            "Babyflessen",
+            "Spenen",
+            "Slabbetjes & Spuugdoekjes"
+          ]
+        },
+        {
+          "name": "Cadeaus & Speelgoed",
+          "labels": [
+            "Alles in Babycadeaus",
+            "Baby- & Peuterspeelgoed",
+            "Cadeau inspiratie",
+            "Kraamcadeaus",
+            "Babygeschenksets",
+            "Babyboeken",
+            "Knuffels & Knuffeldoekjes",
+            "Bijtringen",
+            "Badcapes",
+            "Kinderservies",
+            "Muziekmobiel"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mooi & Gezond",
+      "subcategories": [
+        {
+          "name": "Dagelijkse verzorging",
+          "labels": [
+            "Alles in Verzorgingsproducten",
+            "Make-up",
+            "Haarverzorging",
+            "Gezichtsverzorging",
+            "Lichaamsverzorging",
+            "Scheren, Trimmen & Ontharen",
+            "Tand- & mondverzorging",
+            "Hand- & Voetverzorging",
+            "Zonbescherming",
+            "Baardverzorging",
+            "Intieme hygiëne"
+          ]
+        },
+        {
+          "name": "Parfum",
+          "labels": [
+            "Alles in Parfum",
+            "Damesparfum",
+            "Herenparfum",
+            "Unisexparfum",
+            "Luxe parfum"
+          ]
+        },
+        {
+          "name": "Luxe & Professionele verzorging",
+          "labels": [
+            "Luxe make-up",
+            "Luxe gezichtsverzorging",
+            "Luxe gezichtsreiniging",
+            "Dermacosmetica verzorging",
+            "Luxe lichaamsverzorging",
+            "Professionele haarverzorging",
+            "Luxe zonbescherming",
+            "Inspiratie in luxe & professionele verzorging"
+          ]
+        },
+        {
+          "name": "Geschenksets",
+          "labels": [
+            "Alles in geschenksets",
+            "Huidverzorging geschenksets",
+            "Parfum geschenksets",
+            "Haarverzorging geschenksets",
+            "Make-up geschenksets",
+            "Lichaamsmassage geschenksets",
+            "Baardverzorging geschenksets",
+            "Erothische geschenksets"
+          ]
+        },
+        {
+          "name": "Gezondheid",
+          "labels": [
+            "Alles in Gezondheid",
+            "Zelfzorg",
+            "Voedingssupplementen",
+            "Afslanken",
+            "Sportvoeding",
+            "Thuistesten",
+            "Hulpmiddelen",
+            "Optiek",
+            "Ontspanning",
+            "Meetapparatuur",
+            "EHBO",
+            "Gehoor",
+            "Gezondheidsadvies"
+          ]
+        },
+        {
+          "name": "Erotiek",
+          "labels": [
+            "Alles in Erotiek",
+            "Seksspeeltjes",
+            "Sexy lingerie",
+            "Condooms",
+            "Glijmiddel",
+            "BDSM",
+            "Erotische geschenksets",
+            "Erotische drogist",
+            "Sexy kleding",
+            "Erotische massage",
+            "Erotische spelletjes",
+            "Seksmeubels & -machines"
+          ]
+        },
+        {
+          "name": "Persoonlijke verzorgingsapparaten",
+          "labels": [
+            "Alles in Persoonlijke verzorgingsapparaten",
+            "Tand- & Mondverzorging",
+            "Scheren & Trimmen",
+            "Ontharen",
+            "Haarstylingtools",
+            "Weegschalen",
+            "Gezondheidsapparatuur",
+            "Massage & Ontspanning",
+            "Huidverzorging",
+            "Hand- & Voetverzorging",
+            "Pijnverlichting",
+            "Slapen & Ontwaken",
+            "Navullingen"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kleding, Schoenen & Accessoires",
+      "subcategories": [
+        {
+          "name": "Dames",
+          "labels": [
+            "Alles in Damesmode",
+            "Kleding",
+            "Schoenen",
+            "Accessoires",
+            "Sieraden",
+            "Horloges",
+            "Nachtmode & Loungewear",
+            "Lingerie & Badmode",
+            "Tassen",
+            "Beenmode",
+            "Sportkleding",
+            "Kerstlooks",
+            "Outlet"
+          ]
+        },
+        {
+          "name": "Heren",
+          "labels": [
+            "Alles in Herenmode",
+            "Kleding",
+            "Schoenen",
+            "Accessoires",
+            "Sportkleding",
+            "Sieraden",
+            "Horloges",
+            "Pyjama's & Loungewear",
+            "Ondergoed & Zwembroeken",
+            "Sokken",
+            "Tassen",
+            "Kerstlooks",
+            "Outlet"
+          ]
+        },
+        {
+          "name": "Meisjes",
+          "labels": [
+            "Alles in Meisjesmode",
+            "Kleding",
+            "Schoenen",
+            "Accessoires",
+            "Ondergoed & Pyjama's",
+            "Loungewear",
+            "Zwemkleding",
+            "Sieraden & Horloges",
+            "Sportkleding",
+            "Beenmode",
+            "Nieuwe collectie",
+            "Outlet"
+          ]
+        },
+        {
+          "name": "Jongens",
+          "labels": [
+            "Alles in Jongensmode",
+            "Kleding",
+            "Schoenen",
+            "Ondergoed & Pyjama's",
+            "Loungewear",
+            "Sportkleding",
+            "Accessoires",
+            "Sieraden & Horloges",
+            "Zwemkleding",
+            "Sokken",
+            "Nieuwe collectie",
+            "Outlet"
+          ]
+        },
+        {
+          "name": "Baby's",
+          "labels": [
+            "Babykleding",
+            "Accessoires",
+            "Babyschoenen",
+            "Pyjama's & Slaapzakken",
+            "Zwemkleding",
+            "Beenmode",
+            "Alles in Babymode"
+          ]
+        },
+        {
+          "name": "Merken",
+          "labels": [
+            "JACK & JONES",
+            "ONLY",
+            "Hunkemöller",
+            "New Balance",
+            "Scotch & Soda",
+            "WE Fashion",
+            "adidas",
+            "Lucardi",
+            "Eastpak",
+            "Skechers",
+            "Barts",
+            "B.Nosy"
+          ]
+        },
+        {
+          "name": "Inspiratie",
+          "labels": [
+            "Kerstlooks",
+            "Sustainable fashion",
+            "Damesmode inspiratie",
+            "Herenmode inspiratie",
+            "Meisjesmode inspiratie",
+            "Jongensmode inspiratie",
+            "Sieraden inspiratie",
+            "Lingerie & Badmode inspiratie"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sport, Outdoor & Reizen",
+      "subcategories": [
+        {
+          "name": "Sportkleding",
+          "labels": [
+            "Dames",
+            "Heren",
+            "Kinderen",
+            "Alles in Sportkleding",
+            "Nieuwe collectie dames",
+            "Nieuwe collectie heren",
+            "Outlet"
+          ]
+        },
+        {
+          "name": "Sporten",
+          "labels": [
+            "Alles in Sport",
+            "Fitness & Training",
+            "Hardlopen",
+            "Wintersport",
+            "Voetbal",
+            "Hockey",
+            "Padel",
+            "Yoga",
+            "Vechtsport",
+            "Mountainbiken",
+            "Darten",
+            "Outlet"
+          ]
+        },
+        {
+          "name": "Kamperen & Outdoor",
+          "labels": [
+            "Alles in Kamperen & Outdoor",
+            "Kamperen",
+            "Kampeermeubelen",
+            "Outdooruitrusting",
+            "Wandelen",
+            "Hengelsport",
+            "Outdoorkleding & -schoenen",
+            "Regenkleding & Paraplu's",
+            "Waterdichtheid",
+            "Festival",
+            "Outlet"
+          ]
+        },
+        {
+          "name": "Reizen",
+          "labels": [
+            "Alles in Reizen",
+            "Rugzakken",
+            "Backpacks",
+            "Koffers",
+            "Reis- & Weekendtassen",
+            "Reisaccessoires",
+            "Outlet"
+          ]
+        },
+        {
+          "name": "Fietsen",
+          "labels": [
+            "Alles in Fietsen",
+            "Fietsen",
+            "Elektrische Fietsen",
+            "Kinderfietsen",
+            "Fietskleding & Accessoires",
+            "Elektrische Steps",
+            "Fietsaccessoires",
+            "Fietsendragers",
+            "Fietstassen",
+            "Outlet"
+          ]
+        },
+        {
+          "name": "Merken",
+          "labels": [
+            "Nike",
+            "adidas",
+            "Under Armour",
+            "The North Face",
+            "PUMA",
+            "Speedo",
+            "AGU",
+            "SUITSUIT",
+            "Virtufit",
+            "Basil",
+            "Bobike"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kantoor & School",
+      "subcategories": [
+        {
+          "name": "Kantoorartikelen",
+          "labels": [
+            "Alles in Kantoorartikelen",
+            "Kopieer- & Printpapier",
+            "Fotopapier",
+            "Schrijfwaren",
+            "Notitieboeken",
+            "Bureau-accessoires",
+            "Whiteboards & Prikborden",
+            "Archiveren & Organiseren",
+            "Verpakken & Verzenden",
+            "Geldverwerking",
+            "Kantoormeubels",
+            "Batterijen & Opladers"
+          ]
+        },
+        {
+          "name": "Schoolspullen",
+          "labels": [
+            "Alles in Schoolspullen",
+            "Studiespullen & Studieboeken",
+            "Schoolagenda’s",
+            "Rekenmachines",
+            "Etuis",
+            "Notitieboeken & -blokken",
+            "Schriften",
+            "Schrijfwaren",
+            "Mappen",
+            "Boekenkaften",
+            "Schooltassen",
+            "Schoolpakketten"
+          ]
+        },
+        {
+          "name": "Agenda's & Kalenders",
+          "labels": [
+            "Agenda’s",
+            "Bullet journals",
+            "Planners",
+            "Kalenders",
+            "Scheurkalenders",
+            "Wandkalenders",
+            "Verjaardagskalenders"
+          ]
+        },
+        {
+          "name": "Dagboeken & Vriendenboekjes",
+          "labels": [
+            "Alles in Dagboeken & Vriendenboekjes",
+            "Dagboeken",
+            "Vriendeboekjes",
+            "Invulboeken",
+            "Poeziealbums"
+          ]
+        },
+        {
+          "name": "Wenskaarten",
+          "labels": [
+            "Alles in Wenskaarten",
+            "Feestdagenkaarten",
+            "Verjaardagskaarten",
+            "Geboortekaarten",
+            "Wenskaarten zonder boodschap",
+            "Uitnodigingen"
+          ]
+        },
+        {
+          "name": "Tijdschriften & Puzzelboeken",
+          "labels": [
+            "Alles in Tijdschriften en Puzzelboeken",
+            "Puzzelboeken",
+            "Tijdschriften",
+            "Lifestyle & Fashion",
+            "Kinderen & Jeugd",
+            "Hobby & Vrije tijd",
+            "Kennis & Wetenschap",
+            "Huis & Tuin",
+            "Natuur & Reizen",
+            "Sport",
+            "Auto's & Motoren",
+            "Health & Food"
+          ]
+        },
+        {
+          "name": "Fotoalbums & Accessoires",
+          "labels": [
+            "Alles in Fotoalbums",
+            "Fotoalbums",
+            "Fotoplakkers",
+            "Fotohoekjes",
+            "Fototape",
+            "Fotolijm"
+          ]
+        },
+        {
+          "name": "Cadeaupapier & -verpakkingen",
+          "labels": [
+            "Alles in Cadeaupapier &-verpakkingen",
+            "Cadeaupapier",
+            "Cadeauverpakkingen",
+            "Geschenkdozen",
+            "Cadeauzakjes",
+            "Cadeautasjes",
+            "Cadeauversiering",
+            "Cadeaulint",
+            "Cadeaulabels"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wonen, Koken & Huishouden",
+      "subcategories": [
+        {
+          "name": "Alles in Wonen",
+          "labels": [
+            "Alles in wonen",
+            "Woonaccessoires",
+            "Verlichting",
+            "Koken & Tafelen",
+            "Meubels",
+            "Textiel",
+            "Goede Keuze wonen"
+          ]
+        },
+        {
+          "name": "Woonaccessoires",
+          "labels": [
+            "Alles in Woonaccessoires",
+            "Vloerkleden",
+            "Schilderijen & Posters",
+            "Decoratieve accessoires",
+            "Sierkussens",
+            "Fotolijsten",
+            "Kaarsen",
+            "Kamerplanten",
+            "Geurstokjes",
+            "Klokken",
+            "Plaids",
+            "Kapstokken",
+            "Wandplanken- en rekken"
+          ]
+        },
+        {
+          "name": "Verlichting",
+          "labels": [
+            "Alles in Verlichting",
+            "Lichtbronnen",
+            "Kerstverlichting",
+            "LED verlichting",
+            "Slimme verlichting",
+            "Hanglampen",
+            "Plafondlampen",
+            "Vloerlampen",
+            "Tafellampen",
+            "Wandlampen",
+            "Spots",
+            "Badkamerverlichting",
+            "Buitenverlichting"
+          ]
+        },
+        {
+          "name": "Raamdecoratie & Textiel",
+          "labels": [
+            "Alle textiel",
+            "Alle beddengoed",
+            "Dekens & Spreien",
+            "Dekbedden",
+            "Dekbedovertrekken",
+            "Hoofdkussens",
+            "Badtextiel",
+            "Badjassen",
+            "Handdoeken",
+            "Badmatten",
+            "Raamdecoratie",
+            "Gordijnen",
+            "Horren"
+          ]
+        },
+        {
+          "name": "Meubels",
+          "labels": [
+            "Alles in Meubels",
+            "Kasten",
+            "TV meubels",
+            "Dressoirs",
+            "Tafels",
+            "Stoelen",
+            "Fauteuils",
+            "Bedden",
+            "Matrassen",
+            "Bureaustoelen",
+            "Bureaus",
+            "Banken"
+          ]
+        },
+        {
+          "name": "Keukenapparaten",
+          "labels": [
+            "Alles in Keukenapparaten",
+            "Koffiemachines",
+            "Waterkokers",
+            "Keukenmachines & Mixers",
+            "Airfryers, Friteuses & Elektrische kokers",
+            "Koelkasten & Vriezers",
+            "Magnetrons & Ovens",
+            "Funcooking",
+            "Vaatwassers",
+            "Broodbereiding & Grills",
+            "Kookplaten",
+            "Afzuigkappen",
+            "Fornuizen"
+          ]
+        },
+        {
+          "name": "Koken & Tafelen",
+          "labels": [
+            "Alles in Koken & Tafelen",
+            "Pannen",
+            "Servies",
+            "Glazen",
+            "Drank- & Baraccessoires",
+            "Tafelaccessoires",
+            "Bakspullen",
+            "Keukengerei",
+            "Wegen & Meten",
+            "Koffie- & Theeaccessoires",
+            "Keukenmessen",
+            "Barbecues",
+            "Barbecue accessoires"
+          ]
+        },
+        {
+          "name": "Huishouden",
+          "labels": [
+            "Alles in Huishouden",
+            "Voedsel bewaren",
+            "Prullenbakken",
+            "Schoonmaken",
+            "Stofzuigers",
+            "Wassen",
+            "Drogen",
+            "Strijken",
+            "Vaatwassers",
+            "Opbergen",
+            "Boodschappen doen",
+            "Papier"
+          ]
+        },
+        {
+          "name": "Klimaat & Smart Home",
+          "labels": [
+            "Kachels",
+            "Sfeerhaarden",
+            "Ventilatoren",
+            "Airco's",
+            "Luchtreinigers",
+            "Luchtbevochtigers",
+            "Luchtontvochtigers",
+            "Slimme verlichting",
+            "Slimme thermostaten",
+            "Slimme stekkers",
+            "Slimme deurbellen",
+            "Slimme speakers",
+            "Alles in Smart Home"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kerst, Dier, Tuin & Klussen",
+      "subcategories": [
+        {
+          "name": "Kerst",
+          "labels": [
+            "Kerstinspiratie",
+            "Adventskalenders",
+            "Kerstbomen",
+            "Kerstverlichting",
+            "Kerstballen",
+            "Kerstboomversiering",
+            "Guirlandes",
+            "Kerstkransen",
+            "Kerstdorpen",
+            "Kerstversiering",
+            "Kerstpakketten",
+            "Alles voor kerst"
+          ]
+        },
+        {
+          "name": "Tuingereedschap & Onderhoud",
+          "labels": [
+            "Alles voor Tuin",
+            "Accu gereedschap",
+            "Tuingereedschap",
+            "Hogedrukreinigers",
+            "Bewatering",
+            "Grond & bemesting",
+            "Insecten & Ongediertebestrijding",
+            "Onkruidbestrijding",
+            "Kunstgras",
+            "Bergingen",
+            "Hekken",
+            "Schuttingen",
+            "Bestrating"
+          ]
+        },
+        {
+          "name": "Tuininrichting",
+          "labels": [
+            "Alles voor Tuin",
+            "Tuinmeubelen",
+            "Partytenten",
+            "Tuindecoratie",
+            "Buitenverlichting",
+            "Tuinverwarming",
+            "Zonwering",
+            "Tuinplanten",
+            "Plantenbakken & bloempotten",
+            "Weerstations",
+            "Tuinschermen",
+            "Barbecues"
+          ]
+        },
+        {
+          "name": "Planten, Bloemen & Moestuin",
+          "labels": [
+            "Alles voor Tuin",
+            "Moestuin",
+            "Kamerplanten",
+            "Plantenbakken & bloempotten",
+            "Plantenrekken",
+            "Bomen",
+            "Tuinplanten",
+            "Plantenvoeding",
+            "Plantbescherming",
+            "Bloemen",
+            "Zaden",
+            "Bloembollen"
+          ]
+        },
+        {
+          "name": "Gereedschap, Bouwmaterialen & Verf",
+          "labels": [
+            "Alles in Klussen",
+            "Accu gereedschap",
+            "Elektrisch gereedschap",
+            "Handgereedschap",
+            "Verven",
+            "Behangen",
+            "Bouwmateriaal",
+            "Deuren",
+            "Elektra",
+            "IJzerwaren",
+            "Verhuis- & Transportmiddelen",
+            "Werkkleding",
+            "Vloeren & Tegels"
+          ]
+        },
+        {
+          "name": "Verduurzamen & Beveiligen",
+          "labels": [
+            "Alles voor Energie Besparen",
+            "Alles in Centrale Verwarming",
+            "Alles in Duurzame Energie",
+            "Alles in Brandbeveiliging",
+            "Alles in Inbraakbeveiliging",
+            "Thermostaten",
+            "Radiatorknoppen",
+            "Radiatorventilatoren",
+            "Isolatiefolie",
+            "Tochtstrips",
+            "Rookmelders",
+            "Beveiligingscamera's",
+            "Deurbellen"
+          ]
+        },
+        {
+          "name": "Keuken, Badkamer & Sanitair",
+          "labels": [
+            "Alles in Keuken",
+            "Alles in Badkamer & Sanitair",
+            "Keukenkranen",
+            "Wastafel- Douche & Badkranen",
+            "Douches",
+            "Badkamer accessoires",
+            "Toiletten",
+            "Badkamermeubels",
+            "Baden",
+            "Wastafels & Fonteinen",
+            "Veiligheid & Comfort",
+            "Wellness"
+          ]
+        },
+        {
+          "name": "Huisdieren",
+          "labels": [
+            "Dierenwinkel",
+            "Honden",
+            "Katten",
+            "Knaagdieren",
+            "Konijnen",
+            "Vissen",
+            "Binnensvogels",
+            "Reptielen",
+            "Puppywinkel",
+            "Kittenwinkel"
+          ]
+        },
+        {
+          "name": "Tuinvogels, Paarden & Boerderijdieren",
+          "labels": [
+            "Tuinvogels",
+            "Paarden",
+            "Tuindieren",
+            "Boerderijdieren",
+            "Kippen",
+            "Aanbiedingen"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Auto, Motor & Fiets",
+      "subcategories": [
+        {
+          "name": "Car audio",
+          "labels": [
+            "Alles in Car audio",
+            "Autoradio's",
+            "Autoversterkers",
+            "Autospeakers",
+            "Autosubwoofers",
+            "Car audio accessoires"
+          ]
+        },
+        {
+          "name": "Auto-accessoires",
+          "labels": [
+            "Alles in Auto-accessoires",
+            "Elektronica",
+            "Navigatie & Accessoires",
+            "Interieur accessoires",
+            "Exterieur accessoires",
+            "Autogereedschap",
+            "Styling",
+            "Veiligheid",
+            "Car audio",
+            "Carkits",
+            "Transport & Bagage",
+            "Wieldoppen",
+            "Automatten"
+          ]
+        },
+        {
+          "name": "Auto-onderhoud",
+          "labels": [
+            "Alles in Auto-onderhoud",
+            "Interieurverzorging",
+            "Autolak",
+            "Autopoets",
+            "Additieven",
+            "Oliën & Vloeistoffen",
+            "Luchtverfrissers",
+            "Motorolie"
+          ]
+        },
+        {
+          "name": "Auto-onderdelen",
+          "labels": [
+            "Alles in Auto-onderdelen",
+            "Banden & Accessoires",
+            "Ruitenwissers",
+            "Verlichting"
+          ]
+        },
+        {
+          "name": "Motoraccessoires",
+          "labels": [
+            "Alles in Motoraccessoires",
+            "Motorhelmen",
+            "Motorhoezen",
+            "Transport & Bagage",
+            "Communicatiesystemen"
+          ]
+        },
+        {
+          "name": "Motorkleding",
+          "labels": [
+            "Alles in Motorkleding",
+            "Motorpakken",
+            "Motorbroeken",
+            "Motorjassen"
+          ]
+        },
+        {
+          "name": "Scooter",
+          "labels": [
+            "Scooterhelmen",
+            "Scooter accessoires",
+            "Scooter onderdelen",
+            "Elektrische scooters"
+          ]
+        },
+        {
+          "name": "Fietsen",
+          "labels": [
+            "Alles in Fietsen",
+            "Fietsen",
+            "Elektrische Fietsen",
+            "Elektrische Steps",
+            "Fietsaccessoires",
+            "Kinderfietsen",
+            "Fietskleding & Accessoires",
+            "Fietstassen",
+            "Fietsendragers",
+            "Outlet"
+          ]
+        }
+      ]
+    }
+  ]
+}

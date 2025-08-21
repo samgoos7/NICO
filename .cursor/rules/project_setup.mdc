@@ -1,0 +1,302 @@
+---
+alwaysApply: true
+---
+This guide covers how to develop, test, and maintain agents in the NLOCKD agent ecosystem using LangGraph and our modular approach.
+
+## Overview
+
+Our agent architecture is built on **LangGraph**, a framework for building stateful, multi-actor applications with LLMs. We use a modular approach where each agent is self-contained with its own graphs, nodes, schemas, tests, and documentation.
+
+### Current Agents
+
+- **Analyze Input Agent** (`src/analyze_input_agent/`): Validates, analyzes, and normalizes supplier CSV/XLSX into structured rows with unified brands and completeness status
+- **Family Structure Agent** (`src/family_structure_agent/`): Builds hierarchical product families from analyzed CSV rows
+- **Output Writer Agent** (`src/output_writer_agent/`): Converts family structures into product groups and parent SKUs with supplier prefixes, maintaining all original product information in a reorganized catalog
+
+## Agent Setup
+
+### 1. Environment Setup
+
+```bash
+# Create and activate virtual environment
+python3.12 -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Set up environment variables
+cp .env.example .env  # Edit with your API keys
+```
+
+### 2. Project Structure
+
+Each agent follows this standardized structure:
+
+```
+src/your_agent_name/
+├── __init__.py
+├── README.md                    # Agent-specific API documentation
+├── graphs/                      # LangGraph definitions
+│   ├── __init__.py
+│   └── your_graph.py           # Main graph implementation
+├── nodes/                       # Individual graph nodes
+│   ├── __init__.py
+│   ├── node1.py
+│   └── node2.py
+├── schemas/                     # Pydantic models
+│   ├── __init__.py
+│   └── models.py               # Input/Output/State models
+├── prompts/                     # LLM prompts
+│   ├── __init__.py
+│   └── prompts.py
+├── tools/                       # Agent-specific tools
+│   ├── __init__.py
+│   └── tools.py
+├── tests/                       # Test files
+│   ├── test_your_agent.py
+│   └── conftest.py
+├── utils/                       # Utility functions
+│   ├── __init__.py
+│   └── utils.py
+└── docs/                        # API documentation
+    ├── your_agent_openapi.json
+    ├── swagger-ui.html
+    └── serve.py
+```
+
+### 3. LangGraph Configuration
+
+Agents are registered in `langgraph.json`:
+
+```json
+{
+  "graphs": {
+    "your_agent_name": "./src/your_agent_name/graphs/your_graph.py:your_graph_variable"
+  }
+}
+```
+
+## Writing Documentation
+
+### 1. Agent README
+
+Each agent must have a comprehensive `README.md` in its root directory containing:
+
+- **Overview**: Purpose and workflow integration
+- **API Endpoint**: URL, method, authentication
+- **Request/Response Format**: JSON schemas and examples
+- **Status-Based Responses**: All possible statuses and their meanings
+- **Error Handling**: Common errors and solutions
+- **cURL Examples**: Basic and testing requests
+- **Performance Features**: Optimization details
+
+### 2. OpenAPI Documentation
+
+Generate OpenAPI specs for your agent:
+
+1. Create `docs/your_agent_openapi.json` with complete API specification
+2. Include `docs/swagger-ui.html` for interactive documentation
+3. Add `docs/serve.py` for local documentation server
+
+### 3. Serving Documentation Locally
+
+```bash
+# Navigate to agent docs directory
+cd src/your_agent_name/docs
+
+# Start documentation server
+python serve.py
+
+# Access Swagger UI
+open http://localhost:8080/swagger-ui.html
+```
+
+## Implementing and Testing Features
+
+### 1. Development Workflow
+
+1. **Define Schemas**: Start with Pydantic models in `schemas/models.py`
+2. **Build Nodes**: Implement individual processing steps in `nodes/`
+3. **Add Tests**: Write comprehensive tests in `tests/`
+4. **Make Production Ready**: Implement proper API endpoints with status handling
+5. **Document**: Create README and OpenAPI specs following existing patterns
+
+### 2. Testing Strategy
+
+#### Test Structure
+
+```python
+# tests/test_your_agent.py
+import asyncio
+
+def test_your_agent_success():
+    from your_agent.graphs.your_graph import your_graph
+    
+    # Test data
+    input_data = {"key": "value"}
+    
+    # Run graph
+    result = asyncio.run(your_graph.ainvoke(input_data))
+    
+    # Assertions
+    assert result["status"] == "complete"
+    assert "expected_field" in result
+```
+
+#### Running Tests
+
+```bash
+# Run all tests
+python -m pytest
+
+# Run specific agent tests
+python -m pytest src/analyze_input_agent/tests/
+
+# Run with verbose output
+python -m pytest -v
+
+# Run specific test
+python -m pytest src/analyze_input_agent/tests/test_analyze_input_simple.py::test_analyze_input_simple_complete
+```
+
+### 3. Avoiding Regression
+
+- **Comprehensive Test Coverage**: Test all status paths and edge cases
+- **Continuous Integration**: Run tests on every change
+- **Schema Validation**: Use Pydantic for strict input/output validation
+- **Error Handling**: Test error conditions and recovery
+
+## Running Graphs and Checking Outcomes
+
+### 1. Local Development with Logging
+
+```python
+# Direct graph execution with logging
+import asyncio
+import logging
+from your_agent.graphs.your_graph import your_graph
+
+# Set up logging
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
+
+# Test input
+input_data = {
+    "field1": "value1",
+    "field2": "value2"
+}
+
+# Run graph with logging
+logger.info(f"Starting graph execution with input: {input_data}")
+result = asyncio.run(your_graph.ainvoke(input_data))
+logger.info(f"Graph execution completed. Status: {result['status']}")
+logger.info(f"Result: {result}")
+```
+
+### 2. Production Ready Agents
+
+Agents must implement proper status handling and API compatibility:
+
+#### Status Fields
+All agents must return one of these statuses:
+- **`complete`**: Processing successful, ready for next step
+- **`missing`**: Some data missing but can be completed
+- **`incomplete`**: Too much data missing, requires manual intervention  
+- **`error`**: Processing failed, cannot continue
+
+#### Required Response Structure
+```python
+{
+    "status": "complete|missing|incomplete|error",
+    "message": "Human-readable status description",
+    "data_field": [...],  # Agent-specific output data
+    "additional_fields": {...}  # Agent-specific metadata
+}
+```
+
+### 3. Monitoring Outcomes
+
+Check for these key indicators:
+
+- **Status Field**: Proper status classification
+- **Processing Time**: Monitor for performance regressions
+- **Token Usage**: Track LLM costs and optimize
+- **Error Rates**: Monitor failure patterns
+- **Data Quality**: Validate output structure and content
+
+### 4. Debugging Failed Runs
+
+1. **Check Logs**: Review application logs for errors
+2. **Validate Input**: Ensure input matches expected schema
+3. **Direct Invocation**: Test graph directly with logging
+4. **Unit Tests**: Run specific test cases to reproduce issues
+
+## LangGraph and Modular Approach
+
+### Why LangGraph?
+
+LangGraph provides:
+- **Stateful Workflows**: Maintain state across processing steps
+- **Conditional Logic**: Route based on intermediate results
+- **Fan-out/Fan-in**: Process data in parallel for performance
+- **Error Handling**: Robust error recovery and routing
+- **Visual Debugging**: Graph visualization and step-through debugging
+
+### Modular Design Principles
+
+1. **Single Responsibility**: Each node has one clear purpose
+2. **Loose Coupling**: Nodes communicate through state, not direct calls
+3. **High Cohesion**: Related functionality grouped in same agent
+4. **Testability**: Each component can be tested in isolation
+5. **Reusability**: Common patterns extracted to shared utilities
+
+### Documentation Structure Consistency
+
+All agent documentation must follow the exact structure of existing agents:
+
+#### Agent README Structure
+1. **Overview** - Purpose and workflow integration
+2. **Workflow Integration** - Integration flow logic with status handling
+3. **Workflow Process** - Step-by-step processing pipeline
+4. **API Endpoint** - URL, method, authentication details
+5. **Request Format** - JSON schema with examples
+6. **Status-Based Responses** - All possible statuses and meanings
+7. **Input Methods** - Different ways to provide input data
+8. **Response Examples** - Complete success/error examples
+9. **Optional Parameters** - Additional configuration options
+10. **Testing Recommendations** - Row limits and testing practices
+11. **Performance Features** - Optimization details
+12. **Error Handling** - Common errors and solutions
+13. **cURL Examples** - Basic and testing requests
+
+#### OpenAPI Documentation
+- Complete API specification in `docs/agent_name_openapi.json`
+- Interactive Swagger UI in `docs/swagger-ui.html`
+- Local server script in `docs/serve.py`
+
+### Performance Patterns
+
+- **Batching**: Process data in manageable chunks
+- **Parallel Processing**: Use Send() for fan-out operations
+- **Rate Limiting**: Add delays between API calls
+- **Structured Output**: Use Pydantic models for consistent LLM responses
+- **Caching**: Store expensive computations
+
+## Contributing
+
+1. Follow the established project structure
+2. Write comprehensive tests with test modes
+3. Document your agent thoroughly
+4. Use semantic versioning for releases
+5. Submit pull requests with clear descriptions
+
+## Best Practices
+
+- **Environment Variables**: Use for configuration and test modes
+- **Error Messages**: Provide clear, actionable error messages  
+- **Logging**: Add appropriate logging for debugging
+- **Performance**: Consider token usage and processing time
+- **Security**: Never log sensitive data or API keys
+- **Validation**: Use Pydantic for all data validation
+- **Testing**: Aim for >90% test coverage
